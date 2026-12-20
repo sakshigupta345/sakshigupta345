@@ -8,12 +8,11 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 
 | # | Project | Tools | Description | Repository | Date |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Customer Behavior Trend Analysis  | Python Jupyter Notebook - Pandas, PostgreSQL, Power BI  |  This project analyzes customer shopping behavior using sales data across various product categories. I designed and developed a Power BI dashboard, using Pandas to clean the raw data and SQL to conduct business analytics.  |  --- | Dec 2026 |
+| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 3 | Customer Behavior Trend Analysis  | Python Jupyter Notebook - Pandas, PostgreSQL, Power BI  |  This project analyzes customer shopping behavior using sales data across various product categories. I designed and developed a Power BI dashboard, using Pandas to clean the raw data and SQL to conduct business analytics.  | [Repo](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis.git) | Dec 2026 |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 5 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 6 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 
 
 
