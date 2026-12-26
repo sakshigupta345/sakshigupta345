@@ -8,10 +8,11 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 
 | # | Project | Tools | Description | Repository | Date |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | Churn Analysis and Customer Intelligence  | SQL & Python integration, Pandas, Numpy, Sqlite3, Matplotlib, Seaborn  | Engineered an end-to-end churn analytics pipeline for an OTT subscription dataset (20+ KPIs), identifying a 28.6% overall churn rate—directly attributing $73.94/mo in MRR leakage to six at-risk customers, enabling a targeted contract-migration retention strategy.  | Content Cell  | Dec 2026  |
 | 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 3 | Customer Behavior Trend Analysis  | Python Jupyter Notebook - Pandas, PostgreSQL, Power BI  |  This project analyzes customer shopping behavior using sales data across various product categories. I designed and developed a Power BI dashboard, using Pandas to clean the raw data and SQL to conduct business analytics.  | [Repo](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis.git) | Dec 2026 |
+| 3 | Customer Behavior Trend Analysis  | Python Jupyter Notebook - Pandas, PostgreSQL, Power BI  |  Built an end-to-end retail analytics solution using Python (Pandas), SQL, and a 5+ KPI Power BI dashboard to uncover key revenue drivers and customer segments across subscription status, age group, gender, and shipping preferences. | [Repo](https://github.com/sakshigupta345/Customer-Behavior-Trend-Analysis.git) | Dec 2026 |
 | 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 
 
 
